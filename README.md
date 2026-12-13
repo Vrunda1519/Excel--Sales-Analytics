@@ -56,11 +56,7 @@ Analyzes country-level sales performance and compares 2021 actual sales with sal
 - Target vs. actual performance evaluation
 - Data summarization using Excel PivotTables
 
-## Repository Contents
-- `README.md` – Project overview, objectives, and findings
-- Customer Net Sales Performance report
-- Market Performance vs Target report
-  
+
 
 ## Conclusion
 This project demonstrates how Microsoft Excel PivotTables can be used to summarize sales data, evaluate customer and market performance, analyze growth trends, and assess sales performance against targets.
